@@ -1,0 +1,18 @@
+{
+  "name": "doolat/balanced-brackets",
+  "description": "Validates balanced brackets: (), [], {}",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+  },
+  "autoload": {
+    "psr-4": { "Doolat\\BalancedBrackets\\": "src/" }
+  },
+  "autoload-dev": {
+    "psr-4": { "Doolat\\BalancedBrackets\\Tests\\": "tests/" }
+  }
+}
